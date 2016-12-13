@@ -21,11 +21,11 @@ The list is opinionated and not exhaustive.
   - @wbond
 - C#
   - @gwenzek
+- CSS
+  - @Briles
 - LaTeXing
   - @r-stein
   - @randy3k
-- Lua
-  - @FichteFoll
 - Java
   - @djspiewak
 - Php
