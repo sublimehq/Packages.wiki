@@ -23,11 +23,13 @@ The list is opinionated and not exhaustive.
   - @gwenzek
 - CSS
   - @Briles
+- Java
+  - @djspiewak
 - LaTeX
   - @r-stein
   - @randy3k
-- Java
-  - @djspiewak
+- Markdown
+  - @keith-hall
 - Php
   - @wbond
 - Python
