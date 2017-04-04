@@ -23,7 +23,7 @@ The list is opinionated and not exhaustive.
   - @gwenzek
 - CSS
   - @Briles
-- LaTeXing
+- LaTeX
   - @r-stein
   - @randy3k
 - Java
