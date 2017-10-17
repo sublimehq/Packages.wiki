@@ -18,6 +18,7 @@ The list is opinionated and not exhaustive.
   - @Briles
   - @keith-hall
 - C/C++/Objective C
+  - @rwols
   - @wbond
 - C#
   - @gwenzek
@@ -44,6 +45,8 @@ The list is opinionated and not exhaustive.
   - @wbond
 - Scala
   - @djspiewak
+- ShellScript
+  - @rwols
 - Swift
   - @colinta
   - @GregoryBL
