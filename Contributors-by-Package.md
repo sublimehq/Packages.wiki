@@ -22,6 +22,7 @@ The list is opinionated and not exhaustive.
   - @wbond
 - C#
   - @gwenzek
+  - @keith-hall
 - CSS
   - @Briles
 - Java
@@ -32,7 +33,7 @@ The list is opinionated and not exhaustive.
   - @randy3k
 - Markdown
   - @keith-hall
-- Php
+- PHP
   - @wbond
 - Python
   - @wbond
