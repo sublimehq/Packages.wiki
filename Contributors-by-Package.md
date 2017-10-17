@@ -26,6 +26,7 @@ The list is opinionated and not exhaustive.
   - @Briles
 - Java
   - @djspiewak
+  - @ismell
 - LaTeX
   - @r-stein
   - @randy3k
