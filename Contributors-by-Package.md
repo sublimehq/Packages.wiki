@@ -38,6 +38,8 @@ The list is opinionated and not exhaustive.
 - RegExp
   - @keith-hall
   - @FichteFoll
+- R
+  - @randy3k
 - Rust
   - @wbond
 - Scala
