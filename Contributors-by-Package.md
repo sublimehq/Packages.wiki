@@ -28,6 +28,9 @@ The list is opinionated and not exhaustive.
 - Java
   - @djspiewak
   - @ismell
+  - @lastsecondsave
+- JavaScript
+  - @Thom1729
 - LaTeX
   - @r-stein
   - @randy3k
@@ -45,6 +48,7 @@ The list is opinionated and not exhaustive.
   - @randy3k
 - Rust
   - @wbond
+  - @keith-hall
 - Scala
   - @djspiewak
 - ShellScript
@@ -54,3 +58,5 @@ The list is opinionated and not exhaustive.
   - @GregoryBL
 - YAML
   - @FichteFoll
+
+All contributors: https://github.com/sublimehq/Packages/graphs/contributors
