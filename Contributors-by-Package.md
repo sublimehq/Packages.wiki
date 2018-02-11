@@ -47,8 +47,8 @@ The list is opinionated and not exhaustive.
 - R
   - @randy3k
 - Rust
-  - @wbond
   - @keith-hall
+  - @wbond
 - Scala
   - @djspiewak
 - ShellScript
