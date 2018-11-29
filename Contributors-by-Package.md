@@ -23,8 +23,12 @@ The list is opinionated and not exhaustive.
 - C#
   - @gwenzek
   - @keith-hall
+- Clojure
+  - @mitranim
 - CSS
   - @Briles
+- Go
+  - @mitranim
 - Java
   - @djspiewak
   - @ismell
