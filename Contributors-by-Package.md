@@ -40,15 +40,18 @@ The list is opinionated and not exhaustive.
   - @randy3k
 - Markdown
   - @keith-hall
+- Perl
+  - @deathaxe
 - PHP
   - @wbond
 - Python
+  - @FichteFoll
   - @wbond
-  - @FichteFoll
 - RegExp
-  - @keith-hall
   - @FichteFoll
+  - @keith-hall
 - R
+  - @deathaxe
   - @randy3k
 - Rust
   - @keith-hall
