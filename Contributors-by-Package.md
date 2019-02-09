@@ -38,6 +38,8 @@ The list is opinionated and not exhaustive.
 - LaTeX
   - @r-stein
   - @randy3k
+- Makefile
+  - @rwols
 - Markdown
   - @keith-hall
 - Perl
