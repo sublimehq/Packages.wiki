@@ -45,6 +45,7 @@ The list is opinionated and not exhaustive.
 - Perl
   - @deathaxe
 - PHP
+  - @jfcherng
   - @wbond
 - Python
   - @FichteFoll
