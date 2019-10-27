@@ -27,6 +27,14 @@ The list is opinionated and not exhaustive.
   - @mitranim
 - CSS
   - @Briles
+- D
+  - @BenjaminSchaaf
+- Erlang
+  - @deathaxe
+- Git Formats
+  - @deathaxe
+  - @michaelblyons
+  - @y0ssar1an
 - Go
   - @mitranim
 - Java
@@ -38,6 +46,8 @@ The list is opinionated and not exhaustive.
 - LaTeX
   - @r-stein
   - @randy3k
+- Lua
+  - @Thom1729
 - Makefile
   - @rwols
 - Markdown
@@ -66,6 +76,8 @@ The list is opinionated and not exhaustive.
 - Swift
   - @colinta
   - @GregoryBL
+- XML
+  - @deathaxe
 - YAML
   - @FichteFoll
 
